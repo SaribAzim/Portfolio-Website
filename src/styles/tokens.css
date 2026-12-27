@@ -1,0 +1,23 @@
+:root {
+  --hot-bg: #FF4A1C;
+  --blue: #1B34FF;
+  --pink: #FF9FDB;
+  --sun: #FFD21F;
+  --ink: #100C14;
+  --white: #fff;
+
+  /* inside the white figure cards */
+  --paper: #fff;
+  --ink-2: #2B2533;
+  --graphite: #5C5666;
+  --rule: #DDDAE6;
+  --blue-soft: #DDE2FF;
+  --hot: #DB3A0C;
+
+  --display: 'Anybody', 'Arial Black', sans-serif;
+  --sans: 'Hanken Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --gutter: clamp(16px, 2.8vw, 44px);
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --ease-inout: cubic-bezier(.8, 0, .2, 1);
+}
